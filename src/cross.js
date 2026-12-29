@@ -1,7 +1,18 @@
+/**
+ * @param {readonly unknown[]} array
+ * @returns {int}
+ * @requires array.length <= 2147483647
+ * @ensures result === array.length
+ */
 function length(array) {
   return array.length | 0;
 }
 
+/**
+ * @param {number} length
+ * @returns {boolean}
+ * @ensures result === (length <= 0 || Number.isNaN(length))
+ */
 function empty(length) {
   return !(length > 0);
 }

@@ -40,6 +40,12 @@ export function indexes(values, ...keys) {
   return nest(values, Array.from, unique, keys);
 }
 
+/**
+ * @param {readonly unknown[]} values
+ * @returns {unknown}
+ * @requires values.length === 1
+ * @ensures Object.is(result, values[0])
+ */
 function unique(values) {
   if (values.length !== 1) throw new Error("duplicate key");
   return values[0];

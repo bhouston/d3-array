@@ -10,6 +10,11 @@ export default function transpose(matrix) {
   return transpose;
 }
 
+/**
+ * @param {readonly unknown[]} d
+ * @returns {int}
+ * @ensures result === d.length
+ */
 function length(d) {
   return d.length;
 }

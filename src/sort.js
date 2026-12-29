@@ -34,6 +34,17 @@ export function compareDefined(compare = ascending) {
   };
 }
 
+/**
+ * @param {number} a
+ * @param {number} b
+ * @returns {number}
+ * @ensures !Number.isNaN(a) || Number.isNaN(b) || result === 1
+ * @ensures !Number.isNaN(b) || Number.isNaN(a) || result === -1
+ * @ensures !Number.isNaN(a) || !Number.isNaN(b) || result === 0
+ * @ensures a !== b || result === 0
+ * @ensures !(a < b) || result === -1
+ * @ensures !(a > b) || result === 1
+ */
 export function ascendingDefined(a, b) {
-  return (a == null || !(a >= a)) - (b == null || !(b >= b)) || (a < b ? -1 : a > b ? 1 : 0);
+  return (a == null || !(a >= a) ? 1 : 0) - (b == null || !(b >= b) ? 1 : 0) || (a < b ? -1 : a > b ? 1 : 0);
 }

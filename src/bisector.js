@@ -51,6 +51,10 @@ export default function bisector(f) {
   return {left, center, right};
 }
 
+/**
+ * @returns {number}
+ * @ensures result === 0
+ */
 function zero() {
   return 0;
 }
