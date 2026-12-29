@@ -1,3 +1,13 @@
+/**
+ * VerifyScript contract.
+ * @param {number} a
+ * @param {number} b
+ * @returns {number}
+ * @ensures (result === -1) === (b < a)
+ * @ensures (result === 1) === (b > a)
+ * @ensures (result === 0) === (a === b)
+ * @ensures Number.isNaN(result) === (Number.isNaN(a) || Number.isNaN(b))
+ */
 export default function descending(a, b) {
   return a == null || b == null ? NaN
     : b < a ? -1

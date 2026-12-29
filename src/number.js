@@ -1,3 +1,10 @@
+/**
+ * VerifyScript contract.
+ * @param {number | null} x
+ * @returns {number}
+ * @ensures x !== null || Number.isNaN(result)
+ * @ensures x === null || Object.is(result, x)
+ */
 export default function number(x) {
   return x === null ? NaN : +x;
 }
