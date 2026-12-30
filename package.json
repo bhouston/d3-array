@@ -50,9 +50,12 @@
     "globals": "^17.14.0",
     "jsdom": "^21.1.2",
     "rollup": "^4.67.4",
+    "verifyscript": "0.0.24",
     "vitest": "^5.1.0"
   },
   "scripts": {
+    "vsc": "vsc",
+    "verify": "vsc",
     "test": "vitest",
     "lint": "eslint",
     "prepublishOnly": "rm -rf dist && rollup -c"

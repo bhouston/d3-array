@@ -6,8 +6,6 @@ The median index selected the wrong value when observations were missing. Run `n
 
 The study branch includes source refactors. Compare its behavior to a separate checkout of the unmodified base revision `24c015e4d894ee44af6cf6a2cc9e300b1885b0d9` with `node verifyscript-equivalence.mjs ../base-checkout` (Node 24 or later).
 
-With the [VerifyScript CLI](https://github.com/bhouston/verifyscript) on your path, run this command from the repository root.
-
 ```sh
-vsc check --isolated --mixed -p verifyscript.tsconfig.json
+pnpm verify
 ```
