@@ -46,6 +46,14 @@ export default function quickselect(array, k, left = 0, right = Infinity, compar
   return array;
 }
 
+/**
+ * @param {number[]} array
+ * @param {int} i
+ * @param {int} j
+ * @requires 0 <= i && i < array.length && 0 <= j && j < array.length
+ * @ensures Object.is(array[i], old(array[j]))
+ * @ensures Object.is(array[j], old(array[i]))
+ */
 function swap(array, i, j) {
   const t = array[i];
   array[i] = array[j];

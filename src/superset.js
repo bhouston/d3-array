@@ -14,6 +14,12 @@ export default function superset(values, other) {
   return true;
 }
 
+/**
+ * @param {Date | number} value
+ * @returns {number}
+ * @ensures typeof value !== "number" || Object.is(result, value)
+ * @ensures typeof value === "number" || Object.is(result, value.getTime())
+ */
 function intern(value) {
   return value !== null && typeof value === "object" ? value.valueOf() : value;
 }

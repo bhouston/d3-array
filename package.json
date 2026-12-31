@@ -55,7 +55,7 @@
   },
   "scripts": {
     "vsc": "vsc",
-    "verify": "vsc",
+    "verify": "vsc && vsc --config verify.classes.config.js",
     "test": "vitest",
     "lint": "eslint",
     "prepublishOnly": "rm -rf dist && rollup -c"

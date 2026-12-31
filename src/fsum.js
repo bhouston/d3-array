@@ -1,12 +1,26 @@
 // https://github.com/python/cpython/blob/a74eea238f5baba15797e2e8b570d153bc8690a7/Modules/mathmodule.c#L1423
 export class Adder {
   constructor() {
+    /** @type {Float64Array} */
     this._partials = new Float64Array(32);
+    /** @type {int} */
     this._n = 0;
   }
+  /**
+   * @param {number} x
+   * @returns {Adder}
+   * @requires this._partials.length === 32
+   * @requires 0 <= this._n && this._n < 32
+   * @ensures result === this
+   * @ensures 1 <= this._n && this._n <= old(this._n) + 1
+   */
   add(x) {
     const p = this._partials;
     let i = 0;
+    /**
+     * @invariant 0 <= i && i <= j && j <= this._n
+     * @decreases this._n - j
+     */
     for (let j = 0; j < this._n && j < 32; j++) {
       const y = p[j],
         hi = x + y,
