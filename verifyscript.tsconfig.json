@@ -5,31 +5,10 @@
     "noEmit": true,
     "types": []
   },
-  "files": [
-    "src/ascending.js",
-    "src/descending.js",
-    "src/identity.js",
-    "src/number.js",
-    "src/cross.js",
-    "src/transpose.js",
-    "src/permute.js",
-    "src/quickselect.js",
-    "src/superset.js",
-    "src/group.js",
-    "src/bisector.js",
-    "src/pairs.js",
-    "src/sort.js",
-    "src/count.js",
-    "src/sum.js",
-    "src/mean.js",
-    "src/variance.js",
-    "src/min.js",
-    "src/max.js",
-    "src/minIndex.js",
-    "src/maxIndex.js",
-    "src/extent.js",
-    "src/filter.js",
-    "src/every.js",
-    "src/some.js"
+  "include": [
+    "src/**/*.js"
+  ],
+  "exclude": [
+    "src/fsum.js"
   ]
 }
